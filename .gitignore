@@ -1,16 +1,11 @@
-<<<<<<< HEAD
-
 bin/
-
 target/
-
 .classpath
-
 .project
-
 .settings/
 
-=======
+db.properties
+
 # Compiled class file
 *.class
 
@@ -32,7 +27,6 @@ target/
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# virtual machine crash logs
 hs_err_pid*
 replay_pid*
->>>>>>> 388dd5864524575ac7430e081450a50a587ef39e
